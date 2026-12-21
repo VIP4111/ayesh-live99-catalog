@@ -4783,7 +4783,7 @@ http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8
 http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala_bil_arabi/index.m3u8
 #EXTINF:-1 tvg-id="OSNSeriesPrime.ae@SD" tvg-country="AE" tvg-language="eng" ayesh-flag="insecure",OSN Series Prime (1080p)
 http://edge01.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8
-#EXTINF:-1 tvg-id="OSNMoviesPremiere.ae@SD" tvg-country="AE" tvg-language="eng" ayesh-flag="insecure",OSN Movies Premiere (720p)
+#EXTINF:-1 tvg-id="OSNMoviesPremiere.ae@SD" tvg-country="AE" tvg-language="eng" ayesh-adult="1" ayesh-flag="insecure",OSN Movies Premiere (720p)
 http://edge01.cdn.omxx.net:80/live/ar/ae/osn/movies_premiere/index.m3u8
 #EXTINF:-1 tvg-id="OSNShowcaseClassics.ae@SD" tvg-country="AE" tvg-language="eng" ayesh-flag="insecure",OSN Showcase Classics (1080p)
 http://edge01.cdn.omxx.net/live/ar/ae/osn/showcase_classics/index.m3u8
@@ -5225,7 +5225,7 @@ https://iptv.ixfo.com.ar:30443/live/RadioUpTvStreaming/playlist.m3u8
 https://live.enhdtv.com:8081/radioiguazutv/index.m3u8
 #EXTINF:-1 tvg-id="Radiocanal.ar@SD" tvg-country="AR" tvg-language="spa" ayesh-flag="insecure",Radiocanal San Francisco (1080p)
 http://204.199.3.2/.m3u8
-#EXTINF:-1 tvg-id="Retroclub.ar@HD" tvg-country="AR" tvg-language="spa",Retroclub (720p)
+#EXTINF:-1 tvg-id="Retroclub.ar@HD" tvg-country="AR" tvg-language="spa" ayesh-adult="1",Retroclub (720p)
 https://video03.logicahost.com.br/retroclub02/retroclub02/playlist.m3u8
 #EXTINF:-1 tvg-id="RTN.ar@SD" tvg-country="AR" tvg-language="spa",RTN (Neuquén) (720p) [Not 24/7]
 https://media.neuquen.gov.ar/rtn/television/media.m3u8
@@ -5251,9 +5251,9 @@ http://138.121.15.230:9002/SONY/index.m3u8
 http://45.171.64.30:6060/play/a04n/index.m3u8
 #EXTINF:-1 tvg-id="T5Satelital.ar@SD" tvg-country="AR" tvg-language="spa",T5 Satelital
 https://stream.t5satelital.blog/hls/t5satelitalweb.m3u8
-#EXTINF:-1 tvg-id="TelePosadas.ar@SD" tvg-country="AR" tvg-language="spa" ayesh-status="dead",Tele Posadas HD (576p) [Not 24/7]
+#EXTINF:-1 tvg-id="TelePosadas.ar@SD" tvg-country="AR" tvg-language="spa" ayesh-adult="1" ayesh-status="dead",Tele Posadas HD (576p) [Not 24/7]
 https://lbgo.bozztv.com/giatv/giatv-teleposadastv/teleposadastv/playlist.m3u8
-#EXTINF:-1 tvg-id="TelePosadas.ar@SD~6ae49b95" tvg-country="AR" tvg-language="spa",Tele Posadas SD (576p) [Not 24/7]
+#EXTINF:-1 tvg-id="TelePosadas.ar@SD~6ae49b95" tvg-country="AR" tvg-language="spa" ayesh-adult="1",Tele Posadas SD (576p) [Not 24/7]
 https://iptv.ixfo.com.ar:30443/live/TelePosadasTv/playlist.m3u8
 #EXTINF:-1 tvg-id="Telecinco.ar@SD" tvg-country="AR" tvg-language="spa" ayesh-status="dead",TeleCinco Trelew (240p)
 https://videohd.live:19360/8016/8016.m3u8
@@ -24411,7 +24411,7 @@ http://ott.streann.com:8080/loadbalancer/services/public/channels/59e60c4997381e
 https://cootv.cootel.com.ni:8095/Canal40_WTV/playlist.m3u8
 #EXTINF:-1 tvg-id="WTVCanal20.ni@SD~c8f9b0b9" tvg-country="NI" tvg-language="spa",WTV Canal 20 (720p)
 https://cloudvideo.servers10.com:8081/8130/index.m3u8
-#EXTINF:-1 tvg-id="NicaPlus.ni@HD" tvg-country="NI" tvg-language="spa",Nica+ (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="NicaPlus.ni@HD" tvg-country="NI" tvg-language="spa" ayesh-adult="1",Nica+ (720p) [Not 24/7]
 https://cdn.kift.live/live/nica/index.m3u8
 #EXTINF:-1 tvg-id="1AlmereTV.nl@SD" tvg-country="NL" tvg-language="nld",1Almere TV (720p)
 https://d3472rjicrodic.cloudfront.net/nlpo/clr-nlpo/709d5260/index.m3u8
