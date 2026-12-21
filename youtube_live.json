@@ -1,0 +1,31 @@
+{
+  "note": "بث يوتيوب المباشر الرسمي: قناة صاحب الحقوق نفسه، يُشغَّل بمشغّل يوتيوب الرسمي (embed live_stream). معرّفات القنوات متحقق منها.",
+  "channels": [
+    {"id": "UCfiwzLy-8yKzIbsmZTzxDgw", "name": "الجزيرة", "country": "qa", "lang": "ara"},
+    {"id": "UCahpxixMCwoANAftn6IxkTg", "name": "العربية", "country": "ae", "lang": "ara"},
+    {"id": "UCrj5BGAhtWxDfqbza9T9hqA", "name": "الحدث", "country": "ae", "lang": "ara"},
+    {"id": "UCIJXOvggjKtCagMfxvcCzAA", "name": "سكاي نيوز عربية", "country": "ae", "lang": "ara"},
+    {"id": "UC30ditU5JI16o5NbFsHde_Q", "name": "DW عربية", "country": "de", "lang": "ara"},
+    {"id": "UC5GvVahlgulCyo4cshSmbcg", "name": "TRT عربي", "country": "tr", "lang": "ara"},
+    {"id": "UCelk6aHijZq-GJBBB9YpReA", "name": "BBC News عربي", "country": "uk", "lang": "ara"},
+    {"id": "UCn8lMRYDANs_1yAL3iuw7_g", "name": "قناة القرآن الكريم من الشارقة", "country": "ae", "lang": "ara"},
+    {"id": "UC0LSnqrwqtMwl2YwfUpO66g", "name": "الجزيرة الوثائقية", "country": "qa", "lang": "ara"},
+    {"id": "UCCCPCZNChQdGa9EkATeye4g", "name": "France 24 Français", "country": "fr", "lang": "fra"},
+    {"id": "UCO6K_kkdP-lnSCiO3tPx7WA", "name": "franceinfo", "country": "fr", "lang": "fra"},
+    {"id": "UCXwDLMDV86ldKoFVc_g8P0g", "name": "BFMTV", "country": "fr", "lang": "fra"},
+    {"id": "UCW2QcKZiU8aUGg4yxCIditg", "name": "euronews en français", "country": "fr", "lang": "fra"},
+    {"id": "UCQfwfsi5VrQ8yKZ-UWmAEFg", "name": "France 24 English", "country": "fr", "lang": "eng"},
+    {"id": "UCNye-wNBqNL5ZzHSJj3l8Bg", "name": "Al Jazeera English", "country": "qa", "lang": "eng"},
+    {"id": "UCoMdktPbSTixAyNGwb-UYkQ", "name": "Sky News", "country": "uk", "lang": "eng"},
+    {"id": "UCknLrEdhRCp1aegoMqRaCZg", "name": "DW News", "country": "de", "lang": "eng"},
+    {"id": "UCSrZ3UV4jOidv8ppoVuvW9Q", "name": "euronews", "country": "fr", "lang": "eng"},
+    {"id": "UC7fWeaHhqgM4Ry-RMpM2YYw", "name": "TRT World", "country": "tr", "lang": "eng"},
+    {"id": "UCBi2mrWuNuyYy4gbM6fU18Q", "name": "ABC News", "country": "us", "lang": "eng"},
+    {"id": "UCeY0bbntWzzVIaj2z3QigXg", "name": "NBC News", "country": "us", "lang": "eng"},
+    {"id": "UC8p1vwvWtl6T73JiExfWs1g", "name": "CBS News", "country": "us", "lang": "eng"},
+    {"id": "UCIALMKvObZNtJ6AmdCLP7Lg", "name": "Bloomberg Television", "country": "us", "lang": "eng"},
+    {"id": "UCgrNz-aDmcr2uuto8_DL2jg", "name": "CGTN", "country": "cn", "lang": "eng"},
+    {"id": "UCSPEjw8F2nQDtmUKPFNF7_A", "name": "NHK WORLD-JAPAN", "country": "jp", "lang": "eng"},
+    {"id": "UCLA_DiR1FfKNvjuUpBHmylQ", "name": "NASA", "country": "us", "lang": "eng"}
+  ]
+}
