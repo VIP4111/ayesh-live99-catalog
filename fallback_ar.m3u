@@ -5367,6 +5367,8 @@ http://200.50.155.180:8010/play/a0h0l/index.m3u8
 https://streaming.onnethn.com/SPACE_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="C5N.ar@SD" tvg-country="AR" ayesh-flag="insecure",C5N (1080p)
 http://200.50.155.180:8010/play/a0h22/index.m3u8
+#EXTINF:-1 tvg-id="Space.ar@Panregional~3f88c885" tvg-country="AR" ayesh-flag="insecure",Space (1080p)
+http://190.121.140.222:8081/SPACE/index.m3u8
 #EXTINF:-1 tvg-id="AntenneKaernten.at@SD" tvg-country="AT",Antenne Kaernten (720p)
 https://60efd7a2b4d02.streamlock.net/a_kaernten/ngrp:livestream_all/playlist.m3u8
 #EXTINF:-1 tvg-id="AntenneSteiermark.at@SD" tvg-country="AT",Antenne Steiermark (720p)
@@ -11003,6 +11005,8 @@ https://videoserver.tmcreativos.com:19360/gesfnvpamn/gesfnvpamn.m3u8
 http://186.33.57.100:8000/play/a15t/index.m3u8
 #EXTINF:-1 tvg-id="FUTV.cr@SD" tvg-country="CR" ayesh-flag="insecure",FUTV (720p)
 http://186.33.57.100:8000/play/a179/index.m3u8
+#EXTINF:-1 tvg-id="Enlace.cr@SD~9af3d711" tvg-country="CR",Enlace (720p)
+https://streaming.onnethn.com/ENLACE/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalCaribe.cu@SD" tvg-country="CU" ayesh-status="blocked" ayesh-flag="headers",Canal Caribe (720p)
 https://cdn.teveo.cu/live/video/A36pWmuWvZBQskuZ/ngrp:CKZ3s6Wuv4gDjndG.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="Cubavision.cu@SD" tvg-country="CU" ayesh-status="blocked" ayesh-flag="headers",Cubavision (720p) [Not 24/7]
@@ -16153,6 +16157,8 @@ https://streaming.onnethn.com/VTV/playlist.m3u8
 https://streaming.onnethn.com/HCH/playlist.m3u8
 #EXTINF:-1 tvg-id="HCH.hn@SD~7243871b" tvg-country="HN" ayesh-flag="insecure",HCH (1080p)
 http://190.124.20.69/HCH/index.m3u8
+#EXTINF:-1 tvg-id="AztecaHonduras.hn@SD~ad13b048" tvg-country="HN",Azteca Honduras (720p)
+https://streaming.onnethn.com/AZTECA_HONDURAS/playlist.m3u8
 #EXTINF:-1 tvg-id="BravoKidsTV.hr@SD" tvg-country="HR",Bravo! Kids TV
 https://streaming.radiohub.hr/RadioHub_WEB_streaming/BHWUC27pGZ/3.m3u8
 #EXTINF:-1 tvg-id="DiadoraTV.hr@SD" tvg-country="HR",Diadora TV (720p)
@@ -23803,6 +23809,8 @@ https://streaming.onnethn.com/HISTORY_HD/playlist.m3u8
 https://streaming.onnethn.com/BITME/playlist.m3u8
 #EXTINF:-1 tvg-id="CineLatino.mx@SD~ea634975" tvg-country="MX",CineLatino (720p)
 https://streaming.onnethn.com/CINE_LATINO/playlist.m3u8
+#EXTINF:-1 tvg-id="Golden.mx@Panregional~2f0bd088" tvg-country="MX" ayesh-flag="insecure",Golden (1080p)
+http://190.121.140.222:8081/GOLDEN/index.m3u8
 #EXTINF:-1 tvg-id="EstrellaGames.us@SD" tvg-country="US",Estrella Games (1080p)
 https://estrella-games-oando.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="EstrellaNews.us@SD" tvg-country="US",Estrella News (1080p)
@@ -35659,6 +35667,20 @@ http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8
 http://edge02.cdn.omxx.net/live/en/us/unit/nick_jr/index.m3u8
 #EXTINF:-1 tvg-id="Freeform.us@East" tvg-country="US" ayesh-flag="insecure",Freeform (480p)
 http://edge02.cdn.omxx.net/live/en/us/unit/freeform/index.m3u8
+#EXTINF:-1 tvg-id="ELatinAmerica.us@Andes" tvg-country="US",E! Latin America Andes (720p)
+https://streaming.onnethn.com/E_ENTERTAINMENT/playlist.m3u8
+#EXTINF:-1 tvg-id="TNTLatinAmerica.us@Pacific~23e87024" tvg-country="US" ayesh-flag="insecure",TNT Latin America Pacific (1080p)
+http://190.121.140.222:8081/TNT/index.m3u8
+#EXTINF:-1 tvg-id="TCMLatinAmerica.us@Panregional~9885cc4b" tvg-country="US" ayesh-flag="insecure",TCM Latin America (1080p)
+http://190.121.140.222:8081/TCM/index.m3u8
+#EXTINF:-1 tvg-id="HTV.us@SD~380b690e" tvg-country="US" ayesh-flag="insecure",HTV (1080p)
+http://190.121.140.222:8081/HTV/index.m3u8
+#EXTINF:-1 tvg-id="PasionesLatinAmerica.us@SD~20cc4d35" tvg-country="US" ayesh-flag="insecure",Pasiones Latin America (1080p)
+http://190.121.140.222:8081/PASIONES/index.m3u8
+#EXTINF:-1 tvg-id="AXNLatinAmerica.us@Andes~eb5405bb" tvg-country="US" ayesh-flag="insecure",AXN Latin America Andes (1080p)
+http://190.121.140.222:8081/AXN/index.m3u8
+#EXTINF:-1 tvg-id="FanDuelTV.us@SD" tvg-country="US" ayesh-flag="insecure",FanDuel TV (720p)
+http://edge02.cdn.omxx.net/live/en/us/unit/fox_sports_racing/index.m3u8
 #EXTINF:-1 tvg-id="30ADarcizzleOffshore.us@SD" tvg-country="US",30A Darcizzle Offshore (720p)
 https://30a-tv.com/darcizzle.m3u8
 #EXTINF:-1 tvg-id="30AGeorgiaHollywoodReview.us@SD" tvg-country="US",30A Georgia Hollywood Review TV (720p)
