@@ -1,0 +1,7 @@
+# downloaded or rebuilt on every run
+sources/iptv-org/
+sources/free-tv/
+dist/
+reports/collected_links.json
+reports/health.json
+__pycache__/

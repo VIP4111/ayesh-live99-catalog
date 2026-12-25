@@ -1,0 +1,282 @@
+[
+ {
+  "name": "الجزيرة الإنجليزية",
+  "category": "أخبار",
+  "owner": "Al Jazeera Media Network",
+  "title_in_list": "Al Jazeera English (1080p)",
+  "url": "https://live-hls-apps-aje-v3-fa.getaj.net/AJE/index.m3u8",
+  "host": "live-hls-apps-aje-v3-fa.getaj.net",
+  "status": "ok",
+  "already_in_app": true
+ },
+ {
+  "name": "الجزيرة",
+  "category": "أخبار",
+  "owner": "Al Jazeera Media Network",
+  "title_in_list": "Al Jazeera العربية",
+  "url": "https://live-hls-web-aja.getaj.net/AJA/index.m3u8",
+  "host": "live-hls-web-aja.getaj.net",
+  "status": "ok",
+  "already_in_app": true
+ },
+ {
+  "name": "الجزيرة مباشر",
+  "category": "أخبار",
+  "owner": "Al Jazeera Media Network",
+  "title_in_list": "Al Jazeera Mubasher (1080p)",
+  "url": "https://live-hls-apps-ajm-fa.getaj.net/AJM/index.m3u8",
+  "host": "live-hls-apps-ajm-fa.getaj.net",
+  "status": "ok",
+  "already_in_app": true
+ },
+ {
+  "name": "فرانس 24 الإنجليزية",
+  "category": "أخبار",
+  "owner": "France Médias Monde",
+  "title_in_list": "France 24 English (1080p)",
+  "url": "https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8",
+  "host": "live.france24.com",
+  "status": "ok",
+  "already_in_app": true
+ },
+ {
+  "name": "فرانس 24 العربية",
+  "category": "أخبار",
+  "owner": "France Médias Monde",
+  "title_in_list": "France 24 Arabic (1080p)",
+  "url": "https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_5000.m3u8",
+  "host": "live.france24.com",
+  "status": "ok",
+  "already_in_app": true
+ },
+ {
+  "name": "DW الإنجليزية",
+  "category": "أخبار",
+  "owner": "Deutsche Welle",
+  "title_in_list": "DW English (1080p)",
+  "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8",
+  "host": "dwamdstream102.akamaized.net",
+  "status": "ok",
+  "already_in_app": true
+ },
+ {
+  "name": "DW عربية",
+  "category": "أخبار",
+  "owner": "Deutsche Welle",
+  "title_in_list": "DW Arabic (1080p)",
+  "url": "https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8",
+  "host": "dwamdstream103.akamaized.net",
+  "status": "ok",
+  "already_in_app": true
+ },
+ {
+  "name": "سكاي نيوز عربية",
+  "category": "أخبار",
+  "owner": "Sky News Arabia",
+  "title_in_list": "Sky News Arabia (1080p)",
+  "url": "https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8",
+  "host": "live-stream.skynewsarabia.com",
+  "status": "ok",
+  "already_in_app": true
+ },
+ {
+  "name": "يورونيوز الإنجليزية",
+  "category": "أخبار",
+  "owner": "Euronews",
+  "title_in_list": "Euronews English (720p)",
+  "url": "https://cdn-euronews.akamaized.net/live/eds/euronews-en/25002/index.m3u8",
+  "host": "cdn-euronews.akamaized.net",
+  "status": "ok",
+  "already_in_app": true
+ },
+ {
+  "name": "أفريكانيوز",
+  "category": "أخبار",
+  "owner": "Euronews (Africanews)",
+  "title_in_list": "Africanews English (720p)",
+  "url": "https://cdn-euronews.akamaized.net/live/eds/africanews-en/25049/index.m3u8",
+  "host": "cdn-euronews.akamaized.net",
+  "status": "ok",
+  "already_in_app": true
+ },
+ {
+  "name": "TRT World",
+  "category": "أخبار",
+  "owner": "TRT",
+  "title_in_list": "TRT World",
+  "url": "https://tv-trtworld.medya.trt.com.tr/master.m3u8",
+  "host": "tv-trtworld.medya.trt.com.tr",
+  "status": "ok",
+  "already_in_app": true
+ },
+ {
+  "name": "TRT عربي",
+  "category": "أخبار",
+  "owner": "TRT",
+  "title_in_list": "TRT Arabi",
+  "url": "https://tv-trtarabi.medya.trt.com.tr/master.m3u8",
+  "host": "tv-trtarabi.medya.trt.com.tr",
+  "status": "ok",
+  "already_in_app": true
+ },
+ {
+  "name": "CGTN عربي",
+  "category": "أخبار",
+  "owner": "CGTN",
+  "title_in_list": "CGTN Arabic (1080p)",
+  "url": "https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8",
+  "host": "arabic-liveali.cgtn.com",
+  "status": "ok",
+  "already_in_app": true
+ },
+ {
+  "name": "CGTN وثائقي",
+  "category": "وثائقيات",
+  "owner": "CGTN",
+  "title_in_list": "CGTN Documentary (1080p)",
+  "url": "https://english-livebkali.cgtn.com/live/doccgtn.m3u8",
+  "host": "english-livebkali.cgtn.com",
+  "status": "ok",
+  "already_in_app": true
+ },
+ {
+  "name": "NHK World Japan",
+  "category": "أخبار",
+  "owner": "NHK",
+  "title_in_list": "NHK World-Japan (1080p)",
+  "url": "https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8",
+  "host": "masterpl.hls.nhkworld.jp",
+  "status": "ok",
+  "already_in_app": true
+ },
+ {
+  "name": "ABC News Live",
+  "category": "أخبار",
+  "owner": "ABC News",
+  "title_in_list": "ABC News Live 1 (1080p)",
+  "url": "https://abcnews-livestreams.akamaized.net/out/v1/42a9b78d0a1f4b6599bbdfb1ae512bc4/abcn-live-01-cmaf-manifest/abcn-live-01-index.m3u8",
+  "host": "abcnews-livestreams.akamaized.net",
+  "status": "ok",
+  "already_in_app": true
+ },
+ {
+  "name": "CBS News",
+  "category": "أخبار",
+  "owner": "CBS News",
+  "title_in_list": "CBS News 24/7 (720p)",
+  "url": "https://cbsn-us-vtt.cbsnstream.cbsnews.com/out/v1/ef868690d34144509eda696884bf1619/master.m3u8",
+  "host": "cbsn-us-vtt.cbsnstream.cbsnews.com",
+  "status": "ok",
+  "already_in_app": true
+ },
+ {
+  "name": "Fox Weather",
+  "category": "أخبار",
+  "owner": "Fox Weather",
+  "title_in_list": "Fox Weather",
+  "url": "https://247wlive.foxweather.com/stream/index.m3u8",
+  "host": "247wlive.foxweather.com",
+  "status": "ok",
+  "already_in_app": true
+ },
+ {
+  "name": "العربية",
+  "category": "أخبار",
+  "owner": "Al Arabiya",
+  "title_in_list": "Al Arabiya Business (1080p)",
+  "url": "https://live.alarabiya.net/alarabiapublish/aswaaq.smil/playlist.m3u8",
+  "host": "live.alarabiya.net",
+  "status": "ok",
+  "already_in_app": true
+ },
+ {
+  "name": "الحدث",
+  "category": "أخبار",
+  "owner": "Al Arabiya",
+  "title_in_list": "Al Hadath TV (1080p) [Not 24/7]",
+  "url": "https://live.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8",
+  "host": "live.alarabiya.net",
+  "status": "ok",
+  "already_in_app": true
+ },
+ {
+  "name": "الشرق للأخبار",
+  "category": "أخبار",
+  "owner": "Asharq (SRMG)",
+  "title_in_list": "Asharq News (1080p)",
+  "url": "https://live-news.asharq.com/asharq.m3u8",
+  "host": "live-news.asharq.com",
+  "status": "ok",
+  "already_in_app": true
+ },
+ {
+  "name": "Bloomberg TV",
+  "category": "أخبار",
+  "owner": "Bloomberg",
+  "title_in_list": "Bloomberg TV",
+  "url": "https://bloomberg.com/media-manifest/streams/eu.m3u8",
+  "host": "bloomberg.com",
+  "status": "redirect",
+  "already_in_app": true
+ },
+ {
+  "name": "Bloomberg Originals",
+  "category": "وثائقيات",
+  "owner": "Bloomberg",
+  "title_in_list": "Bloomberg Originals (1080p)",
+  "url": "https://bloomberg.com/media-manifest/streams/qt.m3u8",
+  "host": "bloomberg.com",
+  "status": "redirect",
+  "already_in_app": true
+ },
+ {
+  "name": "Arirang TV",
+  "category": "ترفيه",
+  "owner": "Arirang",
+  "title_in_list": "Arirang TV UN (1080p)",
+  "url": "https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8",
+  "host": "amdlive-ch02-ctnd-com.akamaized.net",
+  "status": "ok",
+  "already_in_app": true
+ },
+ {
+  "name": "TV5Monde",
+  "category": "ترفيه",
+  "owner": "TV5Monde",
+  "title_in_list": "TV5Monde Style (1080p) [Geo-blocked]",
+  "url": "https://ott.tv5monde.com/Content/HLS/Live/channel(style1)/variant.m3u8",
+  "host": "ott.tv5monde.com",
+  "status": "ok",
+  "already_in_app": true
+ },
+ {
+  "name": "Red Bull TV",
+  "category": "رياضة",
+  "owner": "Red Bull Media House",
+  "title_in_list": "Red Bull TV (1080p)",
+  "url": "https://freqsyndlin.redbull.com/644/vizio/hls/master/playlist.m3u8",
+  "host": "freqsyndlin.redbull.com",
+  "status": "ok",
+  "already_in_app": true
+ },
+ {
+  "name": "Real Madrid TV",
+  "category": "رياضة",
+  "owner": "Real Madrid CF",
+  "title_in_list": "Real Madrid TV English HD (1080p)",
+  "url": "https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8",
+  "host": "rmtv.akamaized.net",
+  "status": "ok",
+  "already_in_app": true
+ },
+ {
+  "name": "NASA TV",
+  "category": "وثائقيات",
+  "owner": "NASA",
+  "title_in_list": "NASA TV Media",
+  "url": "https://ntv2.akamaized.net/hls/live/2013923/NASA-NTV2-HLS/master.m3u8",
+  "host": "ntv2.akamaized.net",
+  "status": "ok",
+  "already_in_app": true
+ }
+]

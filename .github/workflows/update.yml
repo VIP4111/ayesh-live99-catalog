@@ -1,0 +1,48 @@
+name: update-catalog
+on:
+  schedule:
+    - cron: '0 3 * * *'   # daily, 06:00 in Riyadh
+  workflow_dispatch:
+    inputs:
+      check_links:
+        description: Check every channel link too (also runs every Sunday)
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency: update-catalog
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 scripts/test_build_catalog.py
+      - run: python3 scripts/update_sources.py
+      # Internet Archive is sometimes down: the channels are still updated, with the last film list
+      - run: python3 scripts/collect_ia.py --recent
+        continue-on-error: true
+      - run: python3 scripts/build_catalog.py --publish
+      - name: Decide on the weekly link check
+        id: day
+        run: |
+          if [ "$(date -u +%u)" = 7 ] || [ "${{ inputs.check_links }}" = true ]; then echo "check=true" >> "$GITHUB_OUTPUT"; fi
+      - name: Weekly link check
+        if: steps.day.outputs.check == 'true'
+        continue-on-error: true
+        timeout-minutes: 120
+        run: |
+          python3 scripts/check_streams.py reports/collected_links.json reports/health.json --status
+          rm reports/health.json
+          python3 scripts/build_catalog.py --publish
+      - name: Commit
+        run: |
+          git config user.name "catalog-update"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add channels.m3u fallback_ar.m3u movies.json series.json reports/status.json sources/internet-archive/recent_movies.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Catalog $(date -u +%Y-%m-%d)"
+          git push
